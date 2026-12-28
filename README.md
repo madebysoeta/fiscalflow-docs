@@ -2,7 +2,7 @@
 
 納めた税金がどこへ行き、最後に何に使われたのかを、国と都道府県の公式の数字からたどる Web アプリです。
 
-- 公開している画面: https://madebysoeta.github.io/fiscalflow/
+- 公開している画面: https://fiscalflow.setukhk.workers.dev/
 - 今の状態: 開発中です。画面や数字の範囲は、予告なく変わります。
 
 ## 作った目的
@@ -61,12 +61,3 @@
 - 数字や出典の誤りに気づいたら、Issues で教えてください。
 - 開いたタブは、このブラウザの中(localStorage)にだけ保存します。サーバーへは何も送りません。閲覧データを消すと、最初の状態に戻ります。
 
-## ファイル
-
-| 場所 | 中身 |
-| --- | --- |
-| `index.html` | アプリの画面 |
-| `部品/` | 画面の動き(JavaScript)と見た目(style.css) |
-| `data/` | 公式の資料から作った数字と出典(JavaScript のファイル)。`たどる/` と `事業/` は、開いたときに読む |
-| `vendor/d3.min.js` | D3.js v7.9.0(図を描くライブラリ)。ライセンスは `vendor/LICENSE-d3.txt`(ISC) |
-| `.nojekyll` | GitHub Pages で、ファイルをそのまま配るための空のファイル |
